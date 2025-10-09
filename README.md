@@ -76,5 +76,3 @@ Email: lopitamishra2001@gmail.com
 LinkedIn: https://linkedin.com/in/lopita-mishra-096534191  
 Portfolio: https://lopita-mishra-portfolio.netlify.app/  
 GitHub: https://github.com/MLopita  
-- Applied **Excel-based analytical techniques** to financial data  
-- Generated actionable insights for **risk reduction and decision-making**
